@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhteshem Doner — настоящая турецкая кухня, Ташкент</title>
+<meta name="description" content="Турецкое кафе в Юнусабадском районе: донер, лаваш, супы и салаты. Открыто до 01:00, доставка по Ташкенту. Ниёзбек Йули, 12.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Golos+Text:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · macrostructure: Manifesto · poster stacked claims, bleed blocks, oversized CTA
+ * theme: custom (vibe: "стамбульская улица ночью, жар мангала" · paper oklch(15% 0.015 25) dark · accent oklch(58% 0.19 30) hot red · Oswald + Golos Text)
+ * axes: dark / display-condensed / warm · nav: N7 brutal slab · footer: Ft8 marquee scroll
+ * enrichment: none — typography only · Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V5 */
+:root{
+  --color-paper:   oklch(15% 0.015 25);
+  --color-paper-2: oklch(19% 0.018 25);
+  --color-rule:    oklch(32% 0.015 25);
+  --color-neutral: oklch(70% 0.01 40);
+  --color-ink:     oklch(94% 0.008 80);
+  --color-accent:  oklch(58% 0.19 30);
+  --color-focus:   oklch(70% 0.17 55);
+  --font-display: "Oswald", "Arial Narrow", sans-serif;
+  --font-body: "Golos Text", system-ui, sans-serif;
+  --space-xs:.25rem; --space-sm:.5rem; --space-md:1rem; --space-lg:2rem;
+  --space-xl:3.5rem; --space-2xl:6rem;
+  --text-sm:.875rem; --text-base:1.06rem; --text-md:1.3rem; --text-lg:1.7rem;
+  --text-xl:2.3rem; --text-display: clamp(2.8rem, 10vw, 6rem);
+  --ease-out: cubic-bezier(0.16,1,0.3,1);
+  --dur-short:220ms; --dur-long:420ms;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{overflow-x:clip}
+body{
+  font-family:var(--font-body);font-size:var(--text-base);line-height:1.6;
+  font-weight:400;background:var(--color-paper);color:var(--color-ink);
+}
+html:not([data-lang="uz"]) [data-uz]{display:none}
+html[data-lang="uz"] [data-ru]{display:none}
+.wrap{max-width:64rem;margin-inline:auto;padding-inline:clamp(1rem,4vw,1.5rem)}
+a{color:var(--color-ink)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--color-focus);outline-offset:3px}
+
+/* N7 brutal slab */
+.nav{
+  border-bottom:3px solid var(--color-ink);
+  display:flex;justify-content:space-between;align-items:center;
+  padding-block:var(--space-md);
+}
+.wordmark{
+  font-family:var(--font-display);font-weight:700;text-transform:uppercase;
+  letter-spacing:.06em;font-size:var(--text-md);text-decoration:none
+}
+.lang{display:flex}
+.lang button{
+  font-family:var(--font-display);font-weight:500;letter-spacing:.1em;font-size:var(--text-sm);
+  background:none;border:2px solid var(--color-rule);color:var(--color-neutral);
+  padding:.5rem .9rem;min-height:44px;min-width:44px;cursor:pointer;
+  transition:color var(--dur-short) var(--ease-out),background-color var(--dur-short) var(--ease-out)
+}
+.lang button+button{border-left:0}
+.lang button[aria-pressed="true"]{background:var(--color-ink);color:var(--color-paper);border-color:var(--color-ink)}
+
+/* Manifesto claims */
+.claim{padding-block:var(--space-2xl)}
+.claim h1,.claim p.big{
+  font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-style:normal;
+  font-size:var(--text-display);line-height:1.04;letter-spacing:.01em;max-width:16ch
+}
+.claim .accent-word{color:var(--color-accent)}
+.claim .sub{margin-top:var(--space-lg);font-size:var(--text-md);color:var(--color-neutral);max-width:44ch}
+.bleed{background:var(--color-paper-2)}
+.bleed--accent{background:var(--color-accent);color:oklch(15% 0.02 25)}
+.bleed--accent .sub{color:oklch(25% 0.03 25)}
+.claim h2{
+  font-family:var(--font-display);font-weight:700;text-transform:uppercase;
+  font-size:var(--text-xl);line-height:1.06;letter-spacing:.02em
+}
+
+/* menu poster list */
+.menu-list{list-style:none;margin-top:var(--space-lg)}
+.menu-list li{
+  font-family:var(--font-display);font-weight:500;text-transform:uppercase;
+  font-size:var(--text-lg);line-height:1.2;padding-block:var(--space-md);
+  border-bottom:1px solid var(--color-rule);
+  display:flex;justify-content:space-between;align-items:baseline;gap:var(--space-md)
+}
+.menu-list li span:last-child{
+  font-family:var(--font-body);font-weight:400;text-transform:none;
+  font-size:var(--text-base);color:var(--color-neutral);text-align:right
+}
+
+/* facts strip */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:var(--space-lg);margin-top:var(--space-lg)}
+.facts div{border-top:3px solid var(--color-ink);padding-top:var(--space-md)}
+.facts dt{font-size:var(--text-sm);letter-spacing:.14em;text-transform:uppercase;color:var(--color-neutral)}
+.facts dd{font-size:var(--text-md);font-weight:600;margin-top:var(--space-xs);font-variant-numeric:tabular-nums}
+
+/* oversized CTA block */
+.cta{padding-block:var(--space-2xl)}
+.cta a.block{
+  display:block;background:var(--color-accent);color:oklch(15% 0.02 25);
+  font-family:var(--font-display);font-weight:700;text-transform:uppercase;
+  font-size:clamp(1.4rem,4.5vw,2.6rem);line-height:1.1;letter-spacing:.02em;
+  padding:var(--space-lg);text-decoration:none;text-align:center;
+  transition:transform var(--dur-short) var(--ease-out)
+}
+.cta a.block:hover{transform:translateY(-2px)}
+.cta a.block:active{transform:translateY(0)}
+.cta .alt{display:flex;flex-wrap:wrap;gap:var(--space-md);margin-top:var(--space-md)}
+.cta .alt a{
+  flex:1;min-height:44px;display:inline-flex;align-items:center;justify-content:center;
+  border:2px solid var(--color-ink);padding:.7rem 1.2rem;text-decoration:none;
+  font-family:var(--font-display);font-weight:500;text-transform:uppercase;letter-spacing:.06em;
+  white-space:nowrap;
+  transition:background-color var(--dur-short) var(--ease-out),color var(--dur-short) var(--ease-out)
+}
+.cta .alt a:hover{background:var(--color-ink);color:var(--color-paper)}
+
+/* Ft8 marquee scroll footer */
+footer{border-top:3px solid var(--color-ink);overflow:hidden}
+.marquee-track{
+  display:flex;gap:0;white-space:nowrap;padding-block:var(--space-md);
+  font-family:var(--font-display);font-weight:500;text-transform:uppercase;
+  font-size:var(--text-md);letter-spacing:.08em;color:var(--color-neutral);
+  animation:ticker 32s linear infinite;width:max-content
+}
+@keyframes ticker{to{transform:translateX(-50%)}}
+footer .meta{padding-block:var(--space-md) var(--space-lg);font-size:var(--text-sm);color:var(--color-neutral)}
+footer .meta p+p{margin-top:var(--space-xs)}
+
+.reveal{opacity:0;transform:translateY(8px);animation:reveal var(--dur-long) var(--ease-out) forwards;animation-delay:calc(var(--i,0)*60ms)}
+@keyframes reveal{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:150ms!important;transition-duration:150ms!important}
+  .reveal{animation:reveal 150ms linear forwards}
+  .marquee-track{animation:none;transform:none}
+}
+@media (max-width:40rem){
+  .claim{padding-block:var(--space-xl)}
+  .menu-list li{flex-direction:column;gap:var(--space-xs)}
+  .menu-list li span:last-child{text-align:left}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav" aria-label="Основная навигация">
+    <a class="wordmark" href="#">Muhteshem&nbsp;Doner</a>
+    <div class="lang" role="group" aria-label="Язык">
+      <button type="button" aria-pressed="true" data-setlang="ru">РУ</button>
+      <button type="button" aria-pressed="false" data-setlang="uz">UZ</button>
+    </div>
+  </nav>
+</div>
+
+<header class="claim wrap reveal" style="--i:0">
+  <h1>
+    <span data-ru>Настоящая <span class="accent-word">турецкая</span> кухня.</span>
+    <span data-uz>Haqiqiy <span class="accent-word">turk</span> oshxonasi.</span>
+  </h1>
+  <p class="sub">
+    <span data-ru>Донер, как его готовят в Турции: мясо с вертела, свежий лаваш, огонь. Юнусабад, Ниёзбек Йули, 12.</span>
+    <span data-uz>Doner — Turkiyada pishirilganidek: shishdagi go‘sht, yangi lavash, olov. Yunusobod, Niyozbek Yo‘li, 12.</span>
+  </p>
+</header>
+
+<section class="claim bleed">
+  <div class="wrap">
+    <h2 data-ru>Открыто до часу ночи.</h2>
+    <h2 data-uz>Tungi soat birgacha ochiq.</h2>
+    <p class="sub">
+      <span data-ru>Каждый день с 11:00 до 01:00. Поздний ужин — не проблема, а план.</span>
+      <span data-uz>Har kuni 11:00 dan 01:00 gacha. Kechki ovqat — muammo emas, reja.</span>
+    </p>
+  </div>
+</section>
+
+<section class="claim">
+  <div class="wrap">
+    <h2 data-ru>Меню</h2>
+    <h2 data-uz>Menyu</h2>
+    <ul class="menu-list">
+      <li>
+        <span data-ru>Донер</span><span data-uz>Doner</span>
+        <span data-ru>с вертела, на углях</span><span data-uz>shishdan, ko‘mirda</span>
+      </li>
+      <li>
+        <span data-ru>Лаваш</span><span data-uz>Lavash</span>
+        <span data-ru>свежая выпечка каждый день</span><span data-uz>har kuni yangi yopilgan</span>
+      </li>
+      <li>
+        <span data-ru>Супы</span><span data-uz>Sho‘rvalar</span>
+        <span data-ru>турецкие, по сезону</span><span data-uz>turkcha, mavsumiy</span>
+      </li>
+      <li>
+        <span data-ru>Салаты</span><span data-uz>Salatlar</span>
+        <span data-ru>к донеру и не только</span><span data-uz>donerga va boshqalarga</span>
+      </li>
+    </ul>
+    <dl class="facts">
+      <div>
+        <dt data-ru>Средний чек</dt><dt data-uz>O‘rtacha chek</dt>
+        <dd>80&nbsp;000 <span data-ru>сум</span><span data-uz>so‘m</span></dd>
+      </div>
+      <div>
+        <dt data-ru>Часы</dt><dt data-uz>Ish vaqti</dt>
+        <dd>11:00–01:00</dd>
+      </div>
+      <div>
+        <dt data-ru>Доставка</dt><dt data-uz>Yetkazib berish</dt>
+        <dd data-ru>по Ташкенту</dd><dd data-uz>Toshkent bo‘ylab</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <a class="block" href="tel:+998955580505">
+      <span data-ru>Заказать: +998 95 558 05 05</span>
+      <span data-uz>Buyurtma: +998 95 558 05 05</span>
+    </a>
+    <div class="alt">
+      <a href="https://t.me/MuhteshemDoner_Bot" rel="noopener">
+        <span data-ru>Заказ в Telegram-боте</span><span data-uz>Telegram-bot orqali</span>
+      </a>
+      <a href="https://instagram.com/muhteshemdoner" rel="noopener">Instagram</a>
+      <a href="https://2gis.uz/tashkent/firm/70000001084298516" rel="noopener">
+        <span data-ru>Мы на карте</span><span data-uz>Xaritada</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="marquee-track" aria-hidden="true">
+    <span>Muhteshem&nbsp;Doner&nbsp;·&nbsp;Ташкент&nbsp;·&nbsp;11:00–01:00&nbsp;·&nbsp;Muhteshem&nbsp;Doner&nbsp;·&nbsp;Toshkent&nbsp;·&nbsp;11:00–01:00&nbsp;·&nbsp;</span><span>Muhteshem&nbsp;Doner&nbsp;·&nbsp;Ташкент&nbsp;·&nbsp;11:00–01:00&nbsp;·&nbsp;Muhteshem&nbsp;Doner&nbsp;·&nbsp;Toshkent&nbsp;·&nbsp;11:00–01:00&nbsp;·&nbsp;</span>
+  </div>
+  <div class="wrap meta">
+    <p>
+      <span data-ru>Ниёзбек Йули, 12, Юнусабадский район, Ташкент · muhteshemdoner@gmail.com</span>
+      <span data-uz>Niyozbek Yo‘li, 12, Yunusobod tumani, Toshkent · muhteshemdoner@gmail.com</span>
+    </p>
+    <p data-ru>Демо-концепт сайта. Подготовлен для кафе Muhteshem Doner, 2026.</p>
+    <p data-uz>Sayt demo-konsepti. Muhteshem Doner kafesi uchun tayyorlandi, 2026.</p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('[data-setlang]').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.documentElement.setAttribute('data-lang',b.dataset.setlang);
+    document.documentElement.lang=b.dataset.setlang;
+    document.querySelectorAll('[data-setlang]').forEach(function(x){
+      x.setAttribute('aria-pressed',String(x===b));
+    });
+  });
+});
+</script>
+</body>
+</html>

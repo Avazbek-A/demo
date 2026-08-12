@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Beauty Time by Zahra — салон красоты, Ташкент</title>
+<meta name="description" content="Салон красоты в Мирзо-Улугбекском районе: парикмахерские услуги и ногтевой сервис. Два филиала. Тамары Ханум, 4. Ежедневно 10:00–19:00.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · macrostructure: Split Studio · alternating diptych rows, outlined-chip CTA
+ * theme: custom (vibe: "утренний свет, пудра, тишина салона" · paper oklch(97% 0.008 350) blush · accent oklch(45% 0.09 355) deep mauve · Cormorant Garamond + Manrope)
+ * axes: light / classical-serif / cool-pink · nav: N5 floating pill · footer: Ft5 statement
+ * enrichment: none — typography only · Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V4 */
+:root{
+  --color-paper:   oklch(97% 0.008 350);
+  --color-paper-2: oklch(94% 0.012 350);
+  --color-rule:    oklch(84% 0.015 350);
+  --color-neutral: oklch(48% 0.02 350);
+  --color-ink:     oklch(24% 0.02 345);
+  --color-accent:  oklch(45% 0.09 355);
+  --color-focus:   oklch(52% 0.12 355);
+  --font-display: "Cormorant Garamond", "Georgia", serif;
+  --font-body: "Manrope", system-ui, sans-serif;
+  --space-xs:.25rem; --space-sm:.5rem; --space-md:1rem; --space-lg:2rem;
+  --space-xl:3.5rem; --space-2xl:6rem;
+  --text-sm:.85rem; --text-base:1rem; --text-md:1.25rem; --text-lg:1.6rem;
+  --text-xl:2.1rem; --text-display: clamp(2.5rem, 6vw, 4.6rem);
+  --ease-out: cubic-bezier(0.16,1,0.3,1);
+  --dur-short:220ms; --dur-long:420ms;
+  --radius-pill:999px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{overflow-x:clip}
+body{
+  font-family:var(--font-body);font-size:var(--text-base);line-height:1.65;
+  background:var(--color-paper);color:var(--color-ink);
+}
+html:not([data-lang="uz"]) [data-uz]{display:none}
+html[data-lang="uz"] [data-ru]{display:none}
+.wrap{max-width:66rem;margin-inline:auto;padding-inline:clamp(1rem,4vw,1.5rem)}
+a{color:var(--color-ink)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--color-focus);outline-offset:3px}
+
+/* N5 floating pill */
+.nav{
+  position:sticky;top:var(--space-md);z-index:10;
+  width:min(92%,34rem);margin-inline:auto;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:.4rem .5rem .4rem 1.2rem;
+  background:oklch(97% 0.008 350 / .82);backdrop-filter:blur(10px) saturate(1.4);
+  border:1px solid var(--color-rule);border-radius:var(--radius-pill);
+  box-shadow:0 2px 16px oklch(24% 0.02 345 / .07);
+}
+.wordmark{font-family:var(--font-display);font-weight:600;font-size:var(--text-md);text-decoration:none;letter-spacing:.01em;white-space:nowrap}
+.lang{display:flex;gap:2px}
+.lang button{
+  font-family:var(--font-body);font-size:var(--text-sm);letter-spacing:.06em;
+  background:none;border:0;border-radius:var(--radius-pill);
+  padding:.5rem .8rem;min-height:40px;min-width:44px;
+  color:var(--color-neutral);cursor:pointer;
+  transition:background-color var(--dur-short) var(--ease-out),color var(--dur-short) var(--ease-out)
+}
+.lang button[aria-pressed="true"]{background:var(--color-ink);color:var(--color-paper)}
+
+/* Split Studio rows */
+.row{
+  display:grid;grid-template-columns:7fr 5fr;gap:clamp(var(--space-lg),6vw,var(--space-2xl));
+  align-items:center;padding-block:var(--space-2xl);
+}
+.row--flip{grid-template-columns:5fr 7fr}
+.row--flip .row-text{order:2}
+.row--flip .row-side{order:1}
+.row h1{
+  font-family:var(--font-display);font-weight:500;font-style:normal;
+  font-size:var(--text-display);line-height:1.08;letter-spacing:-.01em;max-width:16ch
+}
+.row h2{
+  font-family:var(--font-display);font-weight:600;font-style:normal;
+  font-size:var(--text-xl);line-height:1.15;letter-spacing:-.005em
+}
+.row .lede{margin-top:var(--space-md);color:var(--color-neutral);max-width:46ch}
+.row-side .panel{
+  background:var(--color-paper-2);border:1px solid var(--color-rule);border-radius:6px;
+  padding:var(--space-lg);
+}
+.panel dt{font-size:var(--text-sm);letter-spacing:.12em;text-transform:uppercase;color:var(--color-neutral)}
+.panel dd{font-size:var(--text-md);margin:.35rem 0 var(--space-md);font-variant-numeric:tabular-nums}
+.panel dd:last-child{margin-bottom:0}
+.panel dd a{text-decoration-color:var(--color-accent);text-underline-offset:3px}
+.svc{list-style:none}
+.svc li{padding-block:var(--space-md);border-bottom:1px solid var(--color-rule);display:flex;align-items:baseline;gap:var(--space-md)}
+.svc li:last-child{border-bottom:0}
+.svc .mark{width:.5rem;height:.5rem;border-radius:50%;background:var(--color-accent);flex:none;transform:translateY(-.1em)}
+.svc b{font-weight:600}
+.svc span.d{color:var(--color-neutral)}
+
+/* CTA chips */
+.book{display:flex;flex-wrap:wrap;gap:var(--space-md);margin-top:var(--space-lg)}
+.chip{
+  display:inline-flex;align-items:center;justify-content:center;min-height:44px;
+  padding:.6rem 1.5rem;border:1.5px solid var(--color-accent);border-radius:var(--radius-pill);
+  color:var(--color-accent);text-decoration:none;font-weight:600;letter-spacing:.01em;white-space:nowrap;
+  transition:background-color var(--dur-short) var(--ease-out),color var(--dur-short) var(--ease-out)
+}
+.chip:hover{background:var(--color-accent);color:var(--color-paper)}
+.chip:active{transform:translateY(1px)}
+.chip--ghost{border-color:var(--color-rule);color:var(--color-ink)}
+.chip--ghost:hover{background:var(--color-paper-2);color:var(--color-ink)}
+
+/* Ft5 statement footer */
+footer{padding-block:var(--space-2xl) var(--space-xl);background:var(--color-paper-2);margin-top:var(--space-xl)}
+footer .statement{
+  font-family:var(--font-display);font-weight:500;font-size:clamp(1.8rem,4.5vw,3rem);
+  line-height:1.15;max-width:38ch;letter-spacing:-.005em
+}
+footer .meta{
+  margin-top:var(--space-xl);padding-top:var(--space-md);border-top:1px solid var(--color-rule);
+  font-size:var(--text-sm);color:var(--color-neutral);
+  display:flex;flex-wrap:wrap;gap:var(--space-xs) var(--space-lg)
+}
+footer .demo{margin-top:var(--space-md);font-size:var(--text-sm);color:var(--color-neutral)}
+
+.reveal{opacity:0;transform:translateY(8px);animation:reveal var(--dur-long) var(--ease-out) forwards;animation-delay:calc(var(--i,0)*60ms)}
+@keyframes reveal{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:150ms!important;transition-duration:150ms!important}
+  .reveal{animation:reveal 150ms linear forwards}
+}
+@media (max-width:60rem){
+  .row,.row--flip{grid-template-columns:1fr;padding-block:var(--space-xl)}
+  .row--flip .row-text{order:1}
+  .row--flip .row-side{order:2}
+}
+@media (max-width:40rem){
+  .book .chip{flex:1}
+}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Основная навигация">
+  <a class="wordmark" href="#">The&nbsp;Beauty&nbsp;Time</a>
+  <div class="lang" role="group" aria-label="Язык">
+    <button type="button" aria-pressed="true" data-setlang="ru">РУ</button>
+    <button type="button" aria-pressed="false" data-setlang="uz">UZ</button>
+  </div>
+</nav>
+
+<header class="row wrap reveal" style="--i:0">
+  <div class="row-text">
+    <h1>
+      <span data-ru>Гармония красоты и&nbsp;уверенности.</span>
+      <span data-uz>Go‘zallik va ishonch uyg‘unligi.</span>
+    </h1>
+    <p class="lede">
+      <span data-ru>Салон The Beauty Time by Zahra — парикмахерские услуги и ногтевой сервис в Мирзо-Улугбекском районе. Два филиала в Ташкенте.</span>
+      <span data-uz>The Beauty Time by Zahra saloni — sartaroshlik xizmatlari va manikyur. Mirzo Ulug‘bek tumani. Toshkentda ikki filial.</span>
+    </p>
+    <div class="book">
+      <a class="chip" href="tel:+998903765566">
+        <span data-ru>Записаться</span><span data-uz>Yozilish</span>
+      </a>
+      <a class="chip chip--ghost" href="https://instagram.com/beauty_time_mirabad" rel="noopener">Instagram</a>
+    </div>
+  </div>
+  <div class="row-side reveal" style="--i:1">
+    <dl class="panel">
+      <dt data-ru>Адрес</dt><dt data-uz>Manzil</dt>
+      <dd>
+        <a href="https://2gis.uz/tashkent/firm/70000001081233147" rel="noopener">
+          <span data-ru>Тамары Ханум, 4, 1&nbsp;этаж</span>
+          <span data-uz>Tamara Xonim, 4, 1-qavat</span>
+        </a>
+      </dd>
+      <dt data-ru>Часы работы</dt><dt data-uz>Ish vaqti</dt>
+      <dd><span data-ru>Ежедневно, 10:00–19:00</span><span data-uz>Har kuni, 10:00–19:00</span></dd>
+      <dt data-ru>Телефон</dt><dt data-uz>Telefon</dt>
+      <dd><a href="tel:+998903765566">+998&nbsp;90&nbsp;376&nbsp;55&nbsp;66</a></dd>
+    </dl>
+  </div>
+</header>
+
+<section class="row row--flip wrap">
+  <div class="row-text">
+    <h2 data-ru>Услуги</h2>
+    <h2 data-uz>Xizmatlar</h2>
+    <p class="lede">
+      <span data-ru>Работаем с формой, цветом и уходом — от стрижки до маникюра.</span>
+      <span data-uz>Shakl, rang va parvarish — soch turmagidan manikyurgacha.</span>
+    </p>
+  </div>
+  <div class="row-side">
+    <ul class="svc">
+      <li><span class="mark" aria-hidden="true"></span>
+        <div>
+          <b data-ru>Парикмахерские услуги</b><b data-uz>Sartaroshlik xizmatlari</b><br>
+          <span class="d" data-ru>стрижки, окрашивание, укладки</span>
+          <span class="d" data-uz>soch olish, bo‘yash, turmaklash</span>
+        </div>
+      </li>
+      <li><span class="mark" aria-hidden="true"></span>
+        <div>
+          <b data-ru>Ногтевой сервис</b><b data-uz>Manikyur xizmati</b><br>
+          <span class="d" data-ru>маникюр, педикюр, покрытие</span>
+          <span class="d" data-uz>manikyur, pedikyur, qoplama</span>
+        </div>
+      </li>
+      <li><span class="mark" aria-hidden="true"></span>
+        <div>
+          <b data-ru>Уход за волосами</b><b data-uz>Soch parvarishi</b><br>
+          <span class="d" data-ru>восстановление и уходовые процедуры</span>
+          <span class="d" data-uz>tiklash va parvarish muolajalari</span>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="row wrap">
+  <div class="row-text">
+    <h2 data-ru>Запись — в одно сообщение</h2>
+    <h2 data-uz>Yozilish — bitta xabar bilan</h2>
+    <p class="lede">
+      <span data-ru>Позвоните или напишите в удобный мессенджер — подберём время в тот же день.</span>
+      <span data-uz>Qo‘ng‘iroq qiling yoki qulay messenjerda yozing — vaqtni o‘sha kuniyoq kelishamiz.</span>
+    </p>
+    <div class="book">
+      <a class="chip" href="tel:+998903765566">
+        <span data-ru>Позвонить</span><span data-uz>Qo‘ng‘iroq qilish</span>
+      </a>
+      <a class="chip chip--ghost" href="https://wa.me/998931022666" rel="noopener">WhatsApp</a>
+      <a class="chip chip--ghost" href="https://instagram.com/zahra_hair.uz" rel="noopener">
+        <span data-ru>Instagram · волосы</span><span data-uz>Instagram · soch</span>
+      </a>
+    </div>
+  </div>
+  <div class="row-side">
+    <dl class="panel">
+      <dt data-ru>Филиалы</dt><dt data-uz>Filiallar</dt>
+      <dd data-ru>2 салона в Ташкенте</dd><dd data-uz>Toshkentda 2 salon</dd>
+      <dt data-ru>Район</dt><dt data-uz>Tuman</dt>
+      <dd data-ru>Мирзо-Улугбекский</dd><dd data-uz>Mirzo Ulug‘bek</dd>
+    </dl>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="statement">
+      <span data-ru>Красота — это внимание к деталям. Мы им живём.</span>
+      <span data-uz>Go‘zallik — tafsilotlarga e’tibor. Biz shu bilan yashaymiz.</span>
+    </p>
+    <div class="meta">
+      <span>The Beauty Time by Zahra</span>
+      <span data-ru>Тамары Ханум, 4, Ташкент</span>
+      <span data-uz>Tamara Xonim, 4, Toshkent</span>
+      <span>10:00–19:00</span>
+      <span>+998&nbsp;90&nbsp;376&nbsp;55&nbsp;66</span>
+    </div>
+    <p class="demo" data-ru>Демо-концепт сайта. Подготовлен для салона The Beauty Time by Zahra, 2026.</p>
+    <p class="demo" data-uz>Sayt demo-konsepti. The Beauty Time by Zahra saloni uchun tayyorlandi, 2026.</p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('[data-setlang]').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.documentElement.setAttribute('data-lang',b.dataset.setlang);
+    document.documentElement.lang=b.dataset.setlang;
+    document.querySelectorAll('[data-setlang]').forEach(function(x){
+      x.setAttribute('aria-pressed',String(x===b));
+    });
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shosh Art — ресторан узбекской кухни, Ташкент</title>
+<meta name="description" content="Аутентичный ресторан в национальном стиле. Узбекская и рыбная кухня, мангал, летняя веранда. Ташкент, улица Карасу, 300а.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · macrostructure: Marquee Hero · H1 knobs: size=xxl, alignment=left-bias, underlay=rule-below
+ * theme: custom (vibe: "узбекская чайхана, люкс, терракота" · paper oklch(96% 0.012 75) · accent oklch(48% 0.14 30) terracotta · Prata + EB Garamond)
+ * axes: light / high-contrast-serif / warm · nav: N9 edge-aligned · footer: Ft1 mast-headed · F3 tabular menu
+ * enrichment: none — typography only · Hallmark · pre-emit critique: P4 H5 E4 S5 R5 V4 */
+:root{
+  --color-paper:   oklch(96% 0.012 75);
+  --color-paper-2: oklch(93% 0.016 75);
+  --color-rule:    oklch(80% 0.02 60);
+  --color-neutral: oklch(48% 0.02 50);
+  --color-ink:     oklch(22% 0.02 40);
+  --color-accent:  oklch(48% 0.14 30);
+  --color-focus:   oklch(52% 0.16 30);
+  --font-display: "Prata", "Georgia", serif;
+  --font-body: "EB Garamond", "Georgia", serif;
+  --space-xs: .25rem; --space-sm: .5rem; --space-md: 1rem; --space-lg: 2rem;
+  --space-xl: 3.5rem; --space-2xl: 5.5rem; --space-3xl: 8rem;
+  --text-sm: .875rem; --text-base: 1.125rem; --text-md: 1.375rem; --text-lg: 1.75rem;
+  --text-xl: 2.2rem; --text-display: clamp(3rem, 11vw, 8.5rem);
+  --ease-out: cubic-bezier(0.16,1,0.3,1);
+  --dur-short: 220ms; --dur-long: 420ms;
+  --rule-thick: 3px solid var(--color-ink);
+  --rule-hair: 1px solid var(--color-rule);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--font-body); font-size:var(--text-base); line-height:1.6;
+  background:var(--color-paper); color:var(--color-ink);
+  font-feature-settings:"onum" 1;
+}
+html:not([data-lang="uz"]) [data-uz]{display:none}
+html[data-lang="uz"] [data-ru]{display:none}
+.wrap{max-width:68rem;margin-inline:auto;padding-inline:clamp(1rem,4vw,1.5rem)}
+a{color:var(--color-ink)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--color-focus);outline-offset:3px}
+
+/* N9 edge-aligned minimal */
+.nav{display:flex;justify-content:space-between;align-items:center;padding-block:var(--space-lg)}
+.wordmark{font-family:var(--font-display);font-size:var(--text-md);letter-spacing:.02em;text-decoration:none}
+.lang{display:flex;gap:2px;border:var(--rule-hair);border-radius:2px}
+.lang button{
+  font-family:var(--font-body);font-size:var(--text-sm);letter-spacing:.08em;
+  background:none;border:0;padding:.55rem .8rem;min-height:44px;min-width:44px;
+  color:var(--color-neutral);cursor:pointer;transition:color var(--dur-short) var(--ease-out)
+}
+.lang button[aria-pressed="true"]{color:var(--color-paper);background:var(--color-ink)}
+
+/* Marquee hero */
+.marquee{padding-block:var(--space-2xl) var(--space-xl)}
+.marquee h1{
+  font-family:var(--font-display);font-weight:400;font-style:normal;
+  font-size:var(--text-display);line-height:1.02;letter-spacing:-.015em;
+  max-width:12ch;
+}
+.marquee .kicker{
+  margin-top:var(--space-lg);font-size:var(--text-md);color:var(--color-neutral);
+  max-width:34ch;
+}
+.rule-thick{border:0;border-top:var(--rule-thick);margin-block:var(--space-lg) 0}
+
+/* below fold */
+.about{padding-block:var(--space-2xl)}
+.about p{max-width:58ch;font-size:var(--text-md)}
+.about p+p{margin-top:var(--space-md)}
+.about .check{margin-top:var(--space-lg);font-size:var(--text-base);color:var(--color-neutral)}
+.check b{color:var(--color-ink);font-weight:600;font-feature-settings:"tnum" 1}
+
+/* F3 tabular menu — key/value, rules every row */
+.menu{padding-block:var(--space-2xl);background:var(--color-paper-2)}
+.menu h2,.info h2{
+  font-family:var(--font-display);font-weight:400;font-size:var(--text-xl);
+  margin-bottom:var(--space-xl);letter-spacing:-.01em
+}
+.menu h2::after,.info h2::after{content:"";display:block;width:2.5rem;border-top:2px solid var(--color-accent);margin-top:var(--space-sm)}
+.menu table{width:100%;border-collapse:collapse}
+.menu th{
+  text-align:left;font-family:var(--font-body);font-weight:600;font-size:var(--text-lg);
+  padding:var(--space-md) 0 var(--space-xs);vertical-align:baseline;white-space:nowrap
+}
+.menu td{
+  color:var(--color-neutral);padding:var(--space-md) 0 var(--space-xs) var(--space-lg);
+  vertical-align:baseline
+}
+.menu tr{border-bottom:var(--rule-hair)}
+.menu .note{margin-top:var(--space-lg);color:var(--color-neutral);font-size:var(--text-base)}
+
+/* info + booking */
+.info{padding-block:var(--space-2xl)}
+.info dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:var(--space-xl) var(--space-lg);max-width:56rem}
+.info dt{font-size:var(--text-sm);letter-spacing:.12em;text-transform:uppercase;color:var(--color-neutral);margin-bottom:var(--space-sm)}
+.info dd{font-size:var(--text-md);font-feature-settings:"tnum" 1}
+.info dd a{text-decoration-color:var(--color-accent);text-underline-offset:3px}
+.book{margin-top:var(--space-2xl);display:flex;flex-wrap:wrap;gap:var(--space-md);align-items:center}
+.chip{
+  display:inline-flex;align-items:center;min-height:44px;padding:.6rem 1.4rem;
+  border:1.5px solid var(--color-ink);border-radius:2px;text-decoration:none;
+  font-size:var(--text-base);letter-spacing:.02em;white-space:nowrap;
+  transition:background-color var(--dur-short) var(--ease-out),color var(--dur-short) var(--ease-out)
+}
+.chip:hover{background:var(--color-ink);color:var(--color-paper)}
+.chip:active{transform:translateY(1px)}
+.chip--accent{border-color:var(--color-accent);color:var(--color-accent)}
+.chip--accent:hover{background:var(--color-accent);color:var(--color-paper)}
+
+/* Ft1 mast-headed */
+footer{border-top:var(--rule-thick);padding-block:var(--space-xl);margin-top:var(--space-xl)}
+footer .mast{font-family:var(--font-display);font-size:var(--text-xl)}
+footer .tag{color:var(--color-neutral);margin-top:var(--space-xs)}
+footer .meta{margin-top:var(--space-lg);font-size:var(--text-sm);color:var(--color-neutral);display:flex;flex-wrap:wrap;gap:var(--space-xs) var(--space-lg)}
+footer .demo{margin-top:var(--space-lg);font-size:var(--text-sm);color:var(--color-neutral);border-top:var(--rule-hair);padding-top:var(--space-md)}
+
+.reveal{opacity:0;transform:translateY(8px);animation:reveal var(--dur-long) var(--ease-out) forwards;animation-delay:calc(var(--i,0)*60ms)}
+@keyframes reveal{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:150ms!important;transition-duration:150ms!important}
+  .reveal{animation:reveal 150ms linear forwards}
+}
+@media (max-width:40rem){
+  .marquee{padding-block:var(--space-xl)}
+  .menu td{padding-left:0;display:block;padding-top:0;padding-bottom:var(--space-md)}
+  .menu th{display:block;padding-bottom:0}
+  .book .chip{flex:1;justify-content:center}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav" aria-label="Основная навигация">
+    <a class="wordmark" href="#">Shosh&nbsp;Art</a>
+    <div class="lang" role="group" aria-label="Язык">
+      <button type="button" aria-pressed="true" data-setlang="ru">РУ</button>
+      <button type="button" aria-pressed="false" data-setlang="uz">UZ</button>
+    </div>
+  </nav>
+</div>
+
+<header class="marquee wrap reveal" style="--i:0">
+  <h1>Shosh Art</h1>
+  <p class="kicker">
+    <span data-ru>Аутентичный ресторан в национальном стиле — на Карасу, 300а.</span>
+    <span data-uz>Milliy uslubdagi o‘ziga xos restoran — Qorasuv, 300a.</span>
+  </p>
+  <hr class="rule-thick">
+</header>
+
+<section class="about wrap reveal" style="--i:1">
+  <p data-ru>Узбекская и рыбная кухня, мангал и летняя веранда. Плов и шашлык — как готовили всегда; стейки и рыба на гриле — как готовят сейчас.</p>
+  <p data-uz>O‘zbek va baliq taomlari, mangal va yozgi ayvon. Palov va shashlik — azaldan pishirilganidek; steyk va grildagi baliq — bugungidek.</p>
+  <p class="check">
+    <span data-ru>Средний чек — <b>250 000 сум</b></span>
+    <span data-uz>O‘rtacha chek — <b>250 000 so‘m</b></span>
+  </p>
+</section>
+
+<section class="menu">
+  <div class="wrap">
+    <h2 data-ru>Кухня</h2>
+    <h2 data-uz>Taomlar</h2>
+    <table>
+      <tbody>
+        <tr>
+          <th scope="row" data-ru>Плов</th><th scope="row" data-uz>Palov</th>
+          <td data-ru>по-ташкентски, из казана</td><td data-uz>Toshkentcha, qozondan</td>
+        </tr>
+        <tr>
+          <th scope="row" data-ru>Шашлык и гриль</th><th scope="row" data-uz>Shashlik va gril</th>
+          <td data-ru>мангал на углях, колбаски, крылышки</td><td data-uz>ko‘mirdagi mangal, kolbasachalar, qanotchalar</td>
+        </tr>
+        <tr>
+          <th scope="row" data-ru>Рыбная кухня</th><th scope="row" data-uz>Baliq taomlari</th>
+          <td data-ru>жареная рыба, рыба на гриле</td><td data-uz>qovurilgan va grildagi baliq</td>
+        </tr>
+        <tr>
+          <th scope="row" data-ru>Стейки</th><th scope="row" data-uz>Steyklar</th>
+          <td data-ru>на открытом огне</td><td data-uz>ochiq olovda</td>
+        </tr>
+        <tr>
+          <th scope="row" data-ru>Супы и салаты</th><th scope="row" data-uz>Sho‘rvalar va salatlar</th>
+          <td data-ru>по сезону</td><td data-uz>mavsumga qarab</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="note" data-ru>Полное меню с ценами — в ресторане и по телефону.</p>
+    <p class="note" data-uz>To‘liq menyu va narxlar — restoranda va telefon orqali.</p>
+  </div>
+</section>
+
+<section class="info wrap">
+  <h2 data-ru>Как нас найти</h2>
+  <h2 data-uz>Manzilimiz</h2>
+  <dl>
+    <div>
+      <dt data-ru>Адрес</dt><dt data-uz>Manzil</dt>
+      <dd>
+        <a href="https://2gis.uz/tashkent/firm/70000001064731250" rel="noopener">
+          <span data-ru>ул. Карасу, 300а, Ташкент</span>
+          <span data-uz>Qorasuv ko‘chasi, 300a, Toshkent</span>
+        </a>
+      </dd>
+    </div>
+    <div>
+      <dt data-ru>Часы работы</dt><dt data-uz>Ish vaqti</dt>
+      <dd>
+        <span data-ru>Ежедневно, 10:00–23:00</span>
+        <span data-uz>Har kuni, 10:00–23:00</span>
+      </dd>
+    </div>
+    <div>
+      <dt data-ru>Телефон</dt><dt data-uz>Telefon</dt>
+      <dd><a href="tel:+998956284444">+998&nbsp;95&nbsp;628&nbsp;44&nbsp;44</a></dd>
+    </div>
+  </dl>
+  <div class="book">
+    <a class="chip chip--accent" href="tel:+998956284444">
+      <span data-ru>Забронировать стол</span><span data-uz>Stol band qilish</span>
+    </a>
+    <a class="chip" href="https://t.me/shosh_restoran" rel="noopener">Telegram</a>
+    <a class="chip" href="https://instagram.com/shosh_artt" rel="noopener">Instagram</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="mast">Shosh&nbsp;Art</p>
+    <p class="tag" data-ru>Ресторан узбекской кухни в национальном стиле</p>
+    <p class="tag" data-uz>Milliy uslubdagi o‘zbek oshxonasi restorani</p>
+    <div class="meta">
+      <span data-ru>ул. Карасу, 300а, Ташкент</span>
+      <span data-uz>Qorasuv ko‘chasi, 300a, Toshkent</span>
+      <span>10:00–23:00</span>
+      <span>+998&nbsp;95&nbsp;628&nbsp;44&nbsp;44</span>
+    </div>
+    <p class="demo" data-ru>Демо-концепт сайта. Подготовлен для ресторана Shosh Art, 2026.</p>
+    <p class="demo" data-uz>Sayt demo-konsepti. Shosh Art restorani uchun tayyorlandi, 2026.</p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('[data-setlang]').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.documentElement.setAttribute('data-lang',b.dataset.setlang);
+    document.documentElement.lang=b.dataset.setlang;
+    document.querySelectorAll('[data-setlang]').forEach(function(x){
+      x.setAttribute('aria-pressed',String(x===b));
+    });
+  });
+});
+</script>
+</body>
+</html>
