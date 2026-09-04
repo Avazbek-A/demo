@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ziyo Lab — учебный центр в Ташкенте: английский, IELTS, ДТМ</title>
+<meta name="description" content="Учебный центр Ziyo Lab, Ташкент: английский, IELTS, подготовка к ДТМ, корейский, программирование для детей. Группы до 12 человек, пробный урок бесплатно.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · genre: editorial · macrostructure: Catalogue · uniform course grid, hairline rows, card-internal links
+ * theme: custom (vibe: "сентябрьское утро, мел, бумага расписания" · paper oklch(97% 0.007 85) warm chalk
+ *        · accent oklch(45% 0.13 255) ink blue · Literata + Golos Text)
+ * axes: light / roman-serif / cool-blue · nav: N6 newspaper masthead · footer: Ft4 dense colophon
+ * enrichment: none — typography only · Hallmark · pre-emit critique: P4 H5 E4 S5 R5 V5 */
+:root{
+  --color-paper:   oklch(97% 0.007 85);
+  --color-paper-2: oklch(94.5% 0.010 85);
+  --color-rule:    oklch(86% 0.012 85);
+  --color-rule-2:  oklch(78% 0.014 85);
+  --color-neutral: oklch(49% 0.018 265);
+  --color-ink:     oklch(23% 0.022 265);
+  --color-accent:  oklch(45% 0.13 255);
+  --color-focus:   oklch(52% 0.15 255);
+
+  --font-display: "Literata", "Georgia", serif;
+  --font-body: "Golos Text", system-ui, sans-serif;
+
+  --space-xs:.25rem; --space-sm:.5rem; --space-md:1rem; --space-lg:2rem;
+  --space-xl:3rem;   --space-2xl:5rem;
+
+  --text-xs:.78rem; --text-sm:.88rem; --text-base:1rem; --text-md:1.18rem;
+  --text-lg:1.5rem; --text-xl:2rem;
+  --text-display: clamp(2.2rem, 5.2vw, 3.9rem);
+
+  --ease-out: cubic-bezier(0.16,1,0.3,1);
+  --dur-short:180ms; --dur-long:400ms;
+  --rule-hair:1px; --rule-thick:3px;
+  --radius-sm:3px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{overflow-x:clip}
+body{
+  font-family:var(--font-body);font-size:var(--text-base);line-height:1.6;
+  background:var(--color-paper);color:var(--color-ink);
+  -webkit-font-smoothing:antialiased;
+}
+html:not([data-lang="uz"]) [data-uz]{display:none}
+html[data-lang="uz"] [data-ru]{display:none}
+.wrap{max-width:72rem;margin-inline:auto;padding-inline:clamp(1rem,4vw,2rem)}
+a{color:var(--color-ink)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--color-focus);outline-offset:3px}
+h1,h2,h3{font-family:var(--font-display);font-style:normal;font-weight:600;letter-spacing:-.012em;overflow-wrap:anywhere;min-width:0}
+
+/* N6 · newspaper masthead */
+.masthead{border-bottom:var(--rule-thick) solid var(--color-ink);background:var(--color-paper)}
+.masthead .wrap{padding-block:var(--space-lg) var(--space-sm)}
+.wordmark{
+  display:block;text-align:center;text-decoration:none;
+  font-family:var(--font-display);font-weight:600;font-size:clamp(2rem,6vw,3.1rem);
+  letter-spacing:-.02em;line-height:1;
+}
+.wordmark small{display:block;font-family:var(--font-body);font-weight:500;
+  font-size:var(--text-xs);letter-spacing:.24em;text-transform:uppercase;
+  color:var(--color-neutral);margin-top:var(--space-sm)}
+.issue{
+  margin-top:var(--space-md);padding-top:var(--space-sm);
+  border-top:var(--rule-hair) solid var(--color-rule);
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  gap:var(--space-sm) var(--space-md);
+  font-size:var(--text-xs);letter-spacing:.06em;color:var(--color-neutral);
+}
+.issue a{white-space:nowrap;text-decoration-color:var(--color-rule-2);text-underline-offset:3px}
+.lang{display:flex;gap:var(--space-xs)}
+.lang button{
+  font-family:var(--font-body);font-size:var(--text-xs);letter-spacing:.1em;
+  background:none;border:var(--rule-hair) solid var(--color-rule);border-radius:var(--radius-sm);
+  padding:.45rem .7rem;min-height:36px;min-width:44px;
+  color:var(--color-neutral);cursor:pointer;white-space:nowrap;
+  transition:background-color var(--dur-short) var(--ease-out),color var(--dur-short) var(--ease-out),border-color var(--dur-short) var(--ease-out);
+}
+.lang button:hover{border-color:var(--color-rule-2)}
+.lang button[aria-pressed="true"]{background:var(--color-ink);border-color:var(--color-ink);color:var(--color-paper)}
+
+/* header */
+.intro{padding-block:var(--space-2xl) var(--space-xl)}
+.intro h1{font-size:var(--text-display);line-height:1.05;max-width:17ch}
+.intro .lede{margin-top:var(--space-md);color:var(--color-neutral);max-width:52ch;font-size:var(--text-md)}
+.facts{
+  margin-top:var(--space-lg);display:flex;flex-wrap:wrap;gap:var(--space-sm) var(--space-lg);
+  font-size:var(--text-sm);color:var(--color-neutral);
+  border-top:var(--rule-hair) solid var(--color-rule);padding-top:var(--space-md);
+  font-variant-numeric:tabular-nums;
+}
+.facts b{font-weight:500;color:var(--color-ink)}
+
+.cta{display:flex;flex-wrap:wrap;gap:var(--space-md);margin-top:var(--space-lg)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;min-height:46px;
+  padding:.7rem 1.5rem;border-radius:var(--radius-sm);white-space:nowrap;
+  font-weight:600;text-decoration:none;letter-spacing:.005em;
+  background:var(--color-accent);color:var(--color-paper);border:var(--rule-hair) solid var(--color-accent);
+  transition:background-color var(--dur-short) var(--ease-out),transform 90ms var(--ease-out);
+}
+.btn:hover{background:var(--color-ink);border-color:var(--color-ink)}
+.btn:active{transform:translateY(1px)}
+.btn--ghost{background:none;color:var(--color-ink);border-color:var(--color-rule-2)}
+.btn--ghost:hover{background:var(--color-paper-2);color:var(--color-ink);border-color:var(--color-ink)}
+
+/* section heads — single column, vertical stack */
+section{padding-block:var(--space-xl)}
+.head{border-top:var(--rule-thick) solid var(--color-ink);padding-top:var(--space-md);margin-bottom:var(--space-lg)}
+.head h2{font-size:var(--text-xl);line-height:1.15}
+.head p{margin-top:var(--space-xs);color:var(--color-neutral);max-width:56ch}
+.head .count{font-size:var(--text-sm);color:var(--color-neutral);font-variant-numeric:tabular-nums}
+
+/* Catalogue grid */
+.cat{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr));gap:0;
+  border-top:var(--rule-hair) solid var(--color-rule)}
+.item{
+  border-bottom:var(--rule-hair) solid var(--color-rule);
+  border-right:var(--rule-hair) solid var(--color-rule);
+  padding:var(--space-lg) var(--space-md) var(--space-lg) 0;
+  display:flex;flex-direction:column;gap:var(--space-sm);min-width:0;
+}
+.item:hover{background:var(--color-paper-2)}
+.item h3{font-size:var(--text-lg);line-height:1.2}
+.item .level{font-size:var(--text-xs);letter-spacing:.14em;text-transform:uppercase;color:var(--color-accent);font-weight:600}
+.item dl{display:grid;grid-template-columns:auto 1fr;gap:.3rem var(--space-md);
+  font-size:var(--text-sm);color:var(--color-neutral);font-variant-numeric:tabular-nums;margin-top:auto;padding-top:var(--space-sm)}
+.item dt{color:var(--color-neutral)}
+.item dd{color:var(--color-ink);text-align:right}
+.item .price{
+  margin-top:var(--space-sm);padding-top:var(--space-sm);
+  border-top:var(--rule-hair) solid var(--color-rule);
+  font-family:var(--font-display);font-size:var(--text-md);font-variant-numeric:tabular-nums;
+}
+.item .price span{font-family:var(--font-body);font-size:var(--text-sm);color:var(--color-neutral)}
+.item .go{
+  margin-top:var(--space-xs);font-size:var(--text-sm);font-weight:600;color:var(--color-accent);
+  text-decoration:none;white-space:nowrap;align-self:start;
+  display:inline-flex;align-items:center;min-height:44px;
+  border-bottom:var(--rule-hair) solid var(--color-rule-2);
+  transition:border-color var(--dur-short) var(--ease-out);
+}
+.item .go:hover{border-color:var(--color-accent)}
+
+/* schedule */
+.tablewrap{overflow-x:auto;border-top:var(--rule-hair) solid var(--color-rule)}
+table{border-collapse:collapse;width:100%;min-width:34rem;font-size:var(--text-sm);font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:var(--space-md) var(--space-md) var(--space-md) 0;border-bottom:var(--rule-hair) solid var(--color-rule)}
+th{font-weight:500;color:var(--color-neutral);font-size:var(--text-xs);letter-spacing:.1em;text-transform:uppercase}
+td:first-child{font-weight:600}
+
+/* steps — genuinely ordinal */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:var(--space-lg)}
+.step{border-top:var(--rule-hair) solid var(--color-rule-2);padding-top:var(--space-md);min-width:0}
+.step .n{font-family:var(--font-display);font-size:var(--text-xl);color:var(--color-accent);line-height:1}
+.step h3{font-size:var(--text-md);margin-top:var(--space-sm)}
+.step p{margin-top:var(--space-xs);color:var(--color-neutral);font-size:var(--text-sm)}
+
+/* teachers */
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:var(--space-lg)}
+.person{border-top:var(--rule-hair) solid var(--color-rule);padding-top:var(--space-md);min-width:0}
+.person b{font-family:var(--font-display);font-size:var(--text-md);font-weight:600;display:block}
+.person .sub{font-size:var(--text-xs);letter-spacing:.12em;text-transform:uppercase;color:var(--color-accent);margin-top:var(--space-xs);display:block}
+.person p{margin-top:var(--space-sm);color:var(--color-neutral);font-size:var(--text-sm)}
+
+/* contact band */
+.band{background:var(--color-paper-2);border-block:var(--rule-hair) solid var(--color-rule);margin-top:var(--space-xl)}
+.band .wrap{padding-block:var(--space-2xl)}
+.band h2{font-size:clamp(1.7rem,3.6vw,2.4rem);line-height:1.15;max-width:20ch}
+.band p{margin-top:var(--space-md);color:var(--color-neutral);max-width:48ch}
+
+/* Ft4 · dense colophon */
+footer{padding-block:var(--space-xl)}
+.colophon{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:var(--space-lg);
+  border-top:var(--rule-thick) solid var(--color-ink);padding-top:var(--space-lg)}
+.colophon h4{font-size:var(--text-xs);letter-spacing:.16em;text-transform:uppercase;color:var(--color-neutral);font-weight:500}
+.colophon ul{list-style:none;margin-top:var(--space-sm);font-size:var(--text-sm);line-height:1.9}
+.colophon a{text-decoration-color:var(--color-rule-2);text-underline-offset:3px;white-space:nowrap}
+.demo{margin-top:var(--space-lg);padding-top:var(--space-md);border-top:var(--rule-hair) solid var(--color-rule);
+  font-size:var(--text-xs);color:var(--color-neutral)}
+
+.reveal{opacity:0;transform:translateY(8px);animation:reveal var(--dur-long) var(--ease-out) forwards;animation-delay:calc(var(--i,0)*70ms)}
+@keyframes reveal{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:150ms!important;transition-duration:150ms!important}
+  .reveal{animation:reveal 150ms linear forwards}
+}
+@media (max-width:48rem){
+  .intro{padding-block:var(--space-xl) var(--space-lg)}
+  .item{padding-right:0;border-right:0}
+  .cta .btn{flex:1 1 auto}
+}
+</style>
+</head>
+<body>
+
+<div class="masthead">
+  <div class="wrap">
+    <a class="wordmark" href="#">Ziyo&nbsp;Lab
+      <small data-ru>Учебный центр · Ташкент</small>
+      <small data-uz>O‘quv markazi · Toshkent</small>
+    </a>
+    <div class="issue">
+      <span data-ru>Юнусабад, ул. Амира Темура 108 · Пн–Сб 9:00–20:00</span>
+      <span data-uz>Yunusobod, Amir Temur ko‘chasi 108 · Du–Sh 9:00–20:00</span>
+      <a href="tel:+998901234567">+998&nbsp;90&nbsp;123&nbsp;45&nbsp;67</a>
+      <div class="lang" role="group" aria-label="Язык / Til">
+        <button type="button" aria-pressed="true" data-setlang="ru">РУ</button>
+        <button type="button" aria-pressed="false" data-setlang="uz">UZ</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<header class="intro wrap reveal" style="--i:0">
+  <h1>
+    <span data-ru>Шесть курсов. Набор в группы — до 15 сентября.</span>
+    <span data-uz>Oltita kurs. Guruhlarga qabul — 15-sentabrgacha.</span>
+  </h1>
+  <p class="lede">
+    <span data-ru>Языки, подготовка к ДТМ и программирование для детей. Группы до 12 человек, преподаватель знает каждого ученика по имени.</span>
+    <span data-uz>Tillar, DTMga tayyorgarlik va bolalar uchun dasturlash. Guruhlar 12 kishigacha, o‘qituvchi har bir o‘quvchini ismi bilan biladi.</span>
+  </p>
+  <div class="cta">
+    <a class="btn" href="https://t.me/ziyolab_demo" rel="noopener">
+      <span data-ru>Записаться на пробный</span><span data-uz>Sinov darsiga yozilish</span>
+    </a>
+    <a class="btn btn--ghost" href="tel:+998901234567">
+      <span data-ru>Позвонить</span><span data-uz>Qo‘ng‘iroq qilish</span>
+    </a>
+  </div>
+  <p class="facts">
+    <span data-ru><b>Пробный урок</b> — бесплатно</span>
+    <span data-uz><b>Sinov darsi</b> — bepul</span>
+    <span data-ru><b>В группе</b> до 12 человек</span>
+    <span data-uz><b>Guruhda</b> 12 kishigacha</span>
+    <span data-ru><b>Старт</b> каждый понедельник</span>
+    <span data-uz><b>Boshlanish</b> har dushanba</span>
+  </p>
+</header>
+
+<section class="wrap reveal" style="--i:1" id="kurslar">
+  <div class="head">
+    <h2 data-ru>Курсы</h2>
+    <h2 data-uz>Kurslar</h2>
+    <p class="count" data-ru>6 направлений · осенний набор 2026/27</p>
+    <p class="count" data-uz>6 yo‘nalish · 2026/27 kuzgi qabul</p>
+  </div>
+
+  <div class="cat">
+    <article class="item">
+      <span class="level">A1 — B2</span>
+      <h3 data-ru>Английский · общий курс</h3>
+      <h3 data-uz>Ingliz tili · umumiy kurs</h3>
+      <dl>
+        <dt data-ru>Занятия</dt><dt data-uz>Darslar</dt><dd data-ru>3 раза в неделю</dd><dd data-uz>haftasiga 3 marta</dd>
+        <dt data-ru>Урок</dt><dt data-uz>Dars</dt><dd>90 <span data-ru>мин</span><span data-uz>daq</span></dd>
+        <dt data-ru>Группа</dt><dt data-uz>Guruh</dt><dd data-ru>до 12 чел.</dd><dd data-uz>12 kishigacha</dd>
+      </dl>
+      <p class="price">450 000 <span data-ru>сум / месяц</span><span data-uz>so‘m / oy</span></p>
+      <a class="go" href="https://t.me/ziyolab_demo" rel="noopener">
+        <span data-ru>Пробный урок</span><span data-uz>Sinov darsi</span>
+      </a>
+    </article>
+
+    <article class="item">
+      <span class="level">B1+ · IELTS</span>
+      <h3 data-ru>IELTS · интенсив</h3>
+      <h3 data-uz>IELTS · intensiv</h3>
+      <dl>
+        <dt data-ru>Занятия</dt><dt data-uz>Darslar</dt><dd data-ru>3 раза в неделю</dd><dd data-uz>haftasiga 3 marta</dd>
+        <dt data-ru>Урок</dt><dt data-uz>Dars</dt><dd>120 <span data-ru>мин</span><span data-uz>daq</span></dd>
+        <dt data-ru>Группа</dt><dt data-uz>Guruh</dt><dd data-ru>до 8 чел.</dd><dd data-uz>8 kishigacha</dd>
+      </dl>
+      <p class="price">750 000 <span data-ru>сум / месяц</span><span data-uz>so‘m / oy</span></p>
+      <a class="go" href="https://t.me/ziyolab_demo" rel="noopener">
+        <span data-ru>Пробный урок</span><span data-uz>Sinov darsi</span>
+      </a>
+    </article>
+
+    <article class="item">
+      <span class="level" data-ru>ДТМ</span><span class="level" data-uz>DTM</span>
+      <h3 data-ru>Математика · подготовка к ДТМ</h3>
+      <h3 data-uz>Matematika · DTMga tayyorgarlik</h3>
+      <dl>
+        <dt data-ru>Занятия</dt><dt data-uz>Darslar</dt><dd data-ru>3 раза в неделю</dd><dd data-uz>haftasiga 3 marta</dd>
+        <dt data-ru>Урок</dt><dt data-uz>Dars</dt><dd>120 <span data-ru>мин</span><span data-uz>daq</span></dd>
+        <dt data-ru>Группа</dt><dt data-uz>Guruh</dt><dd data-ru>до 10 чел.</dd><dd data-uz>10 kishigacha</dd>
+      </dl>
+      <p class="price">600 000 <span data-ru>сум / месяц</span><span data-uz>so‘m / oy</span></p>
+      <a class="go" href="https://t.me/ziyolab_demo" rel="noopener">
+        <span data-ru>Пробный урок</span><span data-uz>Sinov darsi</span>
+      </a>
+    </article>
+
+    <article class="item">
+      <span class="level" data-ru>Для взрослых</span><span class="level" data-uz>Kattalar uchun</span>
+      <h3 data-ru>Русский язык</h3>
+      <h3 data-uz>Rus tili</h3>
+      <dl>
+        <dt data-ru>Занятия</dt><dt data-uz>Darslar</dt><dd data-ru>2 раза в неделю</dd><dd data-uz>haftasiga 2 marta</dd>
+        <dt data-ru>Урок</dt><dt data-uz>Dars</dt><dd>90 <span data-ru>мин</span><span data-uz>daq</span></dd>
+        <dt data-ru>Группа</dt><dt data-uz>Guruh</dt><dd data-ru>до 12 чел.</dd><dd data-uz>12 kishigacha</dd>
+      </dl>
+      <p class="price">400 000 <span data-ru>сум / месяц</span><span data-uz>so‘m / oy</span></p>
+      <a class="go" href="https://t.me/ziyolab_demo" rel="noopener">
+        <span data-ru>Пробный урок</span><span data-uz>Sinov darsi</span>
+      </a>
+    </article>
+
+    <article class="item">
+      <span class="level">TOPIK I</span>
+      <h3 data-ru>Корейский язык</h3>
+      <h3 data-uz>Koreys tili</h3>
+      <dl>
+        <dt data-ru>Занятия</dt><dt data-uz>Darslar</dt><dd data-ru>3 раза в неделю</dd><dd data-uz>haftasiga 3 marta</dd>
+        <dt data-ru>Урок</dt><dt data-uz>Dars</dt><dd>90 <span data-ru>мин</span><span data-uz>daq</span></dd>
+        <dt data-ru>Группа</dt><dt data-uz>Guruh</dt><dd data-ru>до 10 чел.</dd><dd data-uz>10 kishigacha</dd>
+      </dl>
+      <p class="price">500 000 <span data-ru>сум / месяц</span><span data-uz>so‘m / oy</span></p>
+      <a class="go" href="https://t.me/ziyolab_demo" rel="noopener">
+        <span data-ru>Пробный урок</span><span data-uz>Sinov darsi</span>
+      </a>
+    </article>
+
+    <article class="item">
+      <span class="level" data-ru>10 — 14 лет</span><span class="level" data-uz>10 — 14 yosh</span>
+      <h3 data-ru>Программирование для детей</h3>
+      <h3 data-uz>Bolalar uchun dasturlash</h3>
+      <dl>
+        <dt data-ru>Занятия</dt><dt data-uz>Darslar</dt><dd data-ru>2 раза в неделю</dd><dd data-uz>haftasiga 2 marta</dd>
+        <dt data-ru>Урок</dt><dt data-uz>Dars</dt><dd>120 <span data-ru>мин</span><span data-uz>daq</span></dd>
+        <dt data-ru>Группа</dt><dt data-uz>Guruh</dt><dd data-ru>до 8 чел.</dd><dd data-uz>8 kishigacha</dd>
+      </dl>
+      <p class="price">550 000 <span data-ru>сум / месяц</span><span data-uz>so‘m / oy</span></p>
+      <a class="go" href="https://t.me/ziyolab_demo" rel="noopener">
+        <span data-ru>Пробный урок</span><span data-uz>Sinov darsi</span>
+      </a>
+    </article>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="head">
+    <h2 data-ru>Расписание групп</h2>
+    <h2 data-uz>Guruhlar jadvali</h2>
+    <p data-ru>Утренние группы — для школьников второй смены, вечерние — для работающих.</p>
+    <p data-uz>Ertalabki guruhlar — ikkinchi smena o‘quvchilari uchun, kechki guruhlar — ishlaydiganlar uchun.</p>
+  </div>
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr>
+          <th data-ru>Курс</th><th data-uz>Kurs</th>
+          <th data-ru>Дни</th><th data-uz>Kunlar</th>
+          <th data-ru>Утро</th><th data-uz>Ertalab</th>
+          <th data-ru>Вечер</th><th data-uz>Kechqurun</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-ru>Английский · общий</td><td data-uz>Ingliz tili · umumiy</td>
+          <td data-ru>Пн · Ср · Пт</td><td data-uz>Du · Chor · Ju</td>
+          <td>9:00</td><td>18:00</td>
+        </tr>
+        <tr>
+          <td>IELTS</td><td>IELTS</td>
+          <td data-ru>Вт · Чт · Сб</td><td data-uz>Se · Pay · Sh</td>
+          <td>10:00</td><td>19:00</td>
+        </tr>
+        <tr>
+          <td data-ru>Математика · ДТМ</td><td data-uz>Matematika · DTM</td>
+          <td data-ru>Пн · Ср · Пт</td><td data-uz>Du · Chor · Ju</td>
+          <td>11:00</td><td>17:00</td>
+        </tr>
+        <tr>
+          <td data-ru>Русский язык</td><td data-uz>Rus tili</td>
+          <td data-ru>Вт · Чт</td><td data-uz>Se · Pay</td>
+          <td>—</td><td>19:00</td>
+        </tr>
+        <tr>
+          <td data-ru>Корейский</td><td data-uz>Koreys tili</td>
+          <td data-ru>Пн · Ср · Пт</td><td data-uz>Du · Chor · Ju</td>
+          <td>12:00</td><td>18:00</td>
+        </tr>
+        <tr>
+          <td data-ru>Программирование</td><td data-uz>Dasturlash</td>
+          <td data-ru>Сб · Вс</td><td data-uz>Sh · Yak</td>
+          <td>10:00</td><td>—</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="head">
+    <h2 data-ru>Как попасть в группу</h2>
+    <h2 data-uz>Guruhga qanday qo‘shilish mumkin</h2>
+  </div>
+  <div class="steps">
+    <div class="step">
+      <span class="n">1</span>
+      <h3 data-ru>Пробный урок</h3>
+      <h3 data-uz>Sinov darsi</h3>
+      <p data-ru>Приходите на настоящее занятие вашей группы. Бесплатно, без записи в договор.</p>
+      <p data-uz>Guruhingizning haqiqiy darsiga keling. Bepul, shartnomasiz.</p>
+    </div>
+    <div class="step">
+      <span class="n">2</span>
+      <h3 data-ru>Тест на уровень</h3>
+      <h3 data-uz>Daraja testi</h3>
+      <p data-ru>20 минут письменно и короткая беседа с преподавателем — чтобы не попасть в слишком лёгкую группу.</p>
+      <p data-uz>20 daqiqa yozma va o‘qituvchi bilan qisqa suhbat — juda oson guruhga tushib qolmaslik uchun.</p>
+    </div>
+    <div class="step">
+      <span class="n">3</span>
+      <h3 data-ru>Старт в понедельник</h3>
+      <h3 data-uz>Dushanbadan boshlash</h3>
+      <p data-ru>Выбираете удобное время, оплачиваете первый месяц и занимаетесь с ближайшего понедельника.</p>
+      <p data-uz>Qulay vaqtni tanlaysiz, birinchi oy uchun to‘laysiz va eng yaqin dushanbadan boshlaysiz.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="head">
+    <h2 data-ru>Преподаватели</h2>
+    <h2 data-uz>O‘qituvchilar</h2>
+  </div>
+  <div class="people">
+    <div class="person">
+      <b>Feruza Karimova</b>
+      <span class="sub" data-ru>Английский · IELTS</span>
+      <span class="sub" data-uz>Ingliz tili · IELTS</span>
+      <p data-ru>Ведёт группы уровня B1+ и готовит к секциям Speaking и Writing. Каждую неделю разбирает письменные работы отдельно с каждым.</p>
+      <p data-uz>B1+ darajadagi guruhlarni olib boradi, Speaking va Writing bo‘limlariga tayyorlaydi. Har hafta yozma ishlarni har kim bilan alohida tahlil qiladi.</p>
+    </div>
+    <div class="person">
+      <b>Sardor Yo‘ldoshev</b>
+      <span class="sub" data-ru>Математика · ДТМ</span>
+      <span class="sub" data-uz>Matematika · DTM</span>
+      <p data-ru>Работает по вариантам прошлых лет: разбор задачи на доске, затем самостоятельное решение на время.</p>
+      <p data-uz>O‘tgan yillar variantlari bo‘yicha ishlaydi: doskada masala tahlili, so‘ng vaqtga mustaqil yechish.</p>
+    </div>
+    <div class="person">
+      <b>Малика Рахимова</b>
+      <span class="sub" data-ru>Русский · корейский</span>
+      <span class="sub" data-uz>Rus va koreys tillari</span>
+      <p data-ru>Ведёт разговорные группы для взрослых и начальный TOPIK. Домашние задания проверяет в чате группы до следующего занятия.</p>
+      <p data-uz>Kattalar uchun suhbat guruhlari va boshlang‘ich TOPIKni olib boradi. Uy vazifalarini keyingi darsgacha guruh chatida tekshiradi.</p>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <div class="wrap">
+    <h2 data-ru>Приходите на пробный урок на этой неделе</h2>
+    <h2 data-uz>Shu hafta sinov darsiga keling</h2>
+    <p data-ru>Напишите в Telegram, какой курс интересует и в какое время удобно — ответим в течение часа и запишем на ближайшее занятие.</p>
+    <p data-uz>Telegramda qaysi kurs qiziqtirishini va qaysi vaqt qulayligini yozing — bir soat ichida javob beramiz va eng yaqin darsga yozamiz.</p>
+    <div class="cta">
+      <a class="btn" href="https://t.me/ziyolab_demo" rel="noopener">Telegram</a>
+      <a class="btn btn--ghost" href="tel:+998901234567">+998&nbsp;90&nbsp;123&nbsp;45&nbsp;67</a>
+    </div>
+  </div>
+</div>
+
+<footer class="wrap">
+  <div class="colophon">
+    <div>
+      <h4 data-ru>Адрес</h4><h4 data-uz>Manzil</h4>
+      <ul>
+        <li data-ru>Ташкент, Юнусабадский район</li>
+        <li data-uz>Toshkent, Yunusobod tumani</li>
+        <li data-ru>ул. Амира Темура, 108, 3 этаж</li>
+        <li data-uz>Amir Temur ko‘chasi, 108, 3-qavat</li>
+        <li><a href="https://2gis.uz/tashkent" rel="noopener">2GIS</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-ru>Часы работы</h4><h4 data-uz>Ish vaqti</h4>
+      <ul>
+        <li data-ru>Пн — Сб · 9:00 — 20:00</li>
+        <li data-uz>Du — Sh · 9:00 — 20:00</li>
+        <li data-ru>Воскресенье · детские группы</li>
+        <li data-uz>Yakshanba · bolalar guruhlari</li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-ru>Связь</h4><h4 data-uz>Aloqa</h4>
+      <ul>
+        <li><a href="tel:+998901234567">+998 90 123 45 67</a></li>
+        <li><a href="https://t.me/ziyolab_demo" rel="noopener">Telegram</a></li>
+        <li><a href="https://instagram.com/" rel="noopener">Instagram</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-ru>Курсы</h4><h4 data-uz>Kurslar</h4>
+      <ul>
+        <li data-ru>Английский · IELTS</li>
+        <li data-uz>Ingliz tili · IELTS</li>
+        <li data-ru>Математика · ДТМ</li>
+        <li data-uz>Matematika · DTM</li>
+        <li data-ru>Русский · корейский</li>
+        <li data-uz>Rus va koreys tillari</li>
+        <li data-ru>Программирование</li>
+        <li data-uz>Dasturlash</li>
+      </ul>
+    </div>
+  </div>
+  <p class="demo" data-ru>Демо-макет сайта учебного центра. Название, адрес, телефон и цены — условные, для показа структуры. Ташкент, 2026.</p>
+  <p class="demo" data-uz>O‘quv markazi sayti demo-maketi. Nomi, manzili, telefoni va narxlari — tuzilmani ko‘rsatish uchun shartli. Toshkent, 2026.</p>
+</footer>
+
+<script>
+document.querySelectorAll('[data-setlang]').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.documentElement.setAttribute('data-lang',b.dataset.setlang);
+    document.documentElement.lang=b.dataset.setlang;
+    document.querySelectorAll('[data-setlang]').forEach(function(x){
+      x.setAttribute('aria-pressed',String(x===b));
+    });
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+/* Ziyo Lab — design tokens
+ * Hallmark · theme: custom · axes: light / roman-serif / cool-blue
+ * vibe: "сентябрьское утро, мел, бумага расписания"
+ * Portable system for the learning-center template. The demo page inlines these
+ * tokens so it stays a single self-contained file; keep both in sync when editing.
+ */
+:root{
+  /* colour */
+  --color-paper:   oklch(97% 0.007 85);   /* warm chalk paper */
+  --color-paper-2: oklch(94.5% 0.010 85); /* raised surface, contact band */
+  --color-rule:    oklch(86% 0.012 85);   /* hairline */
+  --color-rule-2:  oklch(78% 0.014 85);   /* stronger hairline, ghost button border */
+  --color-neutral: oklch(49% 0.018 265);  /* secondary text */
+  --color-ink:     oklch(23% 0.022 265);  /* primary text, masthead rule */
+  --color-accent:  oklch(45% 0.13 255);   /* ink blue — CTA, level tags, step numerals */
+  --color-focus:   oklch(52% 0.15 255);   /* focus ring */
+
+  /* type */
+  --font-display: "Literata", "Georgia", serif;
+  --font-body: "Golos Text", system-ui, sans-serif;
+
+  /* space — 4pt scale */
+  --space-xs:.25rem; --space-sm:.5rem; --space-md:1rem; --space-lg:2rem;
+  --space-xl:3rem;   --space-2xl:5rem;
+
+  /* text scale */
+  --text-xs:.78rem; --text-sm:.88rem; --text-base:1rem; --text-md:1.18rem;
+  --text-lg:1.5rem; --text-xl:2rem;
+  --text-display: clamp(2.2rem, 5.2vw, 3.9rem);
+
+  /* motion */
+  --ease-out: cubic-bezier(0.16,1,0.3,1);
+  --dur-short:180ms; --dur-long:400ms;
+
+  /* rules and radii */
+  --rule-hair:1px; --rule-thick:3px;
+  --radius-sm:3px;
+}

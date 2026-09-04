@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avazbek. — демо-сайты для бизнеса в Ташкенте</title>
+<meta name="description" content="Примеры сайтов для учебных центров, салонов и кафе в Ташкенте. Одностраничный сайт за 3 дня.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600&family=Golos+Text:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · genre: editorial · macrostructure: Index-First · list of links as the page
+ * theme: custom (vibe: "витрина агентства ночью, лаймовый указатель" · paper oklch(18% 0.015 145)
+ *        · accent oklch(84% 0.19 128) lime · Unbounded + Golos Text)
+ * axes: dark / geometric-sans / chromatic-lime · nav: N9 edge-aligned · footer: Ft2 inline
+ * enrichment: none — typography only · brand-consistent with the Avazbek. site (not client work)
+ * Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V4 */
+:root{
+  --color-paper:   oklch(18% 0.015 145);
+  --color-paper-2: oklch(22% 0.017 145);
+  --color-rule:    oklch(32% 0.018 145);
+  --color-neutral: oklch(72% 0.014 145);
+  --color-ink:     oklch(96% 0.010 145);
+  --color-accent:  oklch(84% 0.19 128);
+  --color-focus:   oklch(84% 0.19 128);
+  --font-display:"Unbounded","Trebuchet MS",sans-serif;
+  --font-body:"Golos Text",system-ui,sans-serif;
+  --space-xs:.25rem; --space-sm:.5rem; --space-md:1rem; --space-lg:2rem;
+  --space-xl:3rem; --space-2xl:5rem;
+  --text-xs:.78rem; --text-sm:.88rem; --text-base:1rem; --text-md:1.15rem;
+  --text-lg:1.45rem; --text-display:clamp(2rem,5vw,3.2rem);
+  --ease-out:cubic-bezier(0.16,1,0.3,1); --dur-short:180ms; --dur-long:400ms;
+  --rule-hair:1px; --radius-sm:3px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{overflow-x:clip}
+body{font-family:var(--font-body);background:var(--color-paper);color:var(--color-ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+html:not([data-lang="uz"]) [data-uz]{display:none}
+html[data-lang="uz"] [data-ru]{display:none}
+.wrap{max-width:60rem;margin-inline:auto;padding-inline:clamp(1rem,4vw,2rem)}
+a{color:var(--color-ink)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--color-focus);outline-offset:3px}
+h1,h2{font-family:var(--font-display);font-style:normal;font-weight:600;letter-spacing:-.02em;overflow-wrap:anywhere;min-width:0}
+
+.top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:var(--space-md);
+  padding-block:var(--space-lg);border-bottom:var(--rule-hair) solid var(--color-rule)}
+.mark{font-family:var(--font-display);font-weight:600;font-size:var(--text-md);text-decoration:none;letter-spacing:-.01em}
+.lang{display:flex;gap:var(--space-xs)}
+.lang button{font-family:var(--font-body);font-size:var(--text-xs);letter-spacing:.1em;background:none;
+  border:var(--rule-hair) solid var(--color-rule);border-radius:var(--radius-sm);padding:.45rem .7rem;
+  min-height:36px;min-width:44px;color:var(--color-neutral);cursor:pointer;white-space:nowrap;
+  transition:background-color var(--dur-short) var(--ease-out),color var(--dur-short) var(--ease-out)}
+.lang button[aria-pressed="true"]{background:var(--color-accent);border-color:var(--color-accent);color:var(--color-paper)}
+
+.intro{padding-block:var(--space-2xl) var(--space-xl)}
+.intro h1{font-size:var(--text-display);line-height:1.08;max-width:18ch}
+.intro p{margin-top:var(--space-md);color:var(--color-neutral);max-width:50ch;font-size:var(--text-md)}
+
+.list{list-style:none;border-top:var(--rule-hair) solid var(--color-rule)}
+.list li{border-bottom:var(--rule-hair) solid var(--color-rule)}
+.list a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--space-sm) var(--space-lg);
+  align-items:baseline;padding-block:var(--space-lg);text-decoration:none;
+  transition:background-color var(--dur-short) var(--ease-out)}
+.list a:hover{background:var(--color-paper-2)}
+.list h2{font-size:var(--text-lg);line-height:1.2}
+.list .kind{display:block;font-family:var(--font-body);font-size:var(--text-xs);letter-spacing:.14em;
+  text-transform:uppercase;color:var(--color-accent);font-weight:500;margin-bottom:var(--space-xs)}
+.list .note{color:var(--color-neutral);font-size:var(--text-sm);margin-top:var(--space-xs);max-width:44ch}
+.list .open{color:var(--color-accent);font-size:var(--text-sm);font-weight:500;white-space:nowrap;justify-self:end}
+
+.close{padding-block:var(--space-2xl)}
+.close h2{font-size:var(--text-lg);max-width:24ch}
+.close p{margin-top:var(--space-md);color:var(--color-neutral);max-width:46ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;margin-top:var(--space-lg);
+  padding:.7rem 1.5rem;border-radius:var(--radius-sm);white-space:nowrap;font-weight:500;text-decoration:none;
+  background:var(--color-accent);color:var(--color-paper);border:var(--rule-hair) solid var(--color-accent);
+  transition:background-color var(--dur-short) var(--ease-out),transform 90ms var(--ease-out)}
+.btn:hover{background:var(--color-ink);border-color:var(--color-ink)}
+.btn:active{transform:translateY(1px)}
+
+footer{border-top:var(--rule-hair) solid var(--color-rule);padding-block:var(--space-lg) var(--space-xl);
+  display:flex;flex-wrap:wrap;gap:var(--space-sm) var(--space-lg);font-size:var(--text-sm);color:var(--color-neutral)}
+
+.reveal{opacity:0;transform:translateY(8px);animation:reveal var(--dur-long) var(--ease-out) forwards;animation-delay:calc(var(--i,0)*70ms)}
+@keyframes reveal{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:150ms!important;transition-duration:150ms!important}
+  .reveal{animation:reveal 150ms linear forwards}
+}
+@media (max-width:40rem){
+  .list a{grid-template-columns:minmax(0,1fr)}
+  .list .open{justify-self:start}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="top">
+  <a class="mark" href="#">Avazbek.</a>
+  <div class="lang" role="group" aria-label="Язык / Til">
+    <button type="button" aria-pressed="true" data-setlang="ru">РУ</button>
+    <button type="button" aria-pressed="false" data-setlang="uz">UZ</button>
+  </div>
+</div>
+
+<header class="intro reveal" style="--i:0">
+  <h1>
+    <span data-ru>Сайты для бизнеса в Ташкенте. За три дня.</span>
+    <span data-uz>Toshkentda biznes uchun saytlar. Uch kunda.</span>
+  </h1>
+  <p>
+    <span data-ru>Четыре демо-макета: учебный центр, салон красоты, ресторан и кафе. Откройте любой с телефона — так же будет выглядеть ваш.</span>
+    <span data-uz>To‘rtta demo-maket: o‘quv markazi, go‘zallik saloni, restoran va kafe. Istalganini telefondan oching — sizniki ham shunday bo‘ladi.</span>
+  </p>
+</header>
+
+<ul class="list reveal" style="--i:1">
+  <li>
+    <a href="ziyo-lab/">
+      <div>
+        <span class="kind" data-ru>Учебный центр</span><span class="kind" data-uz>O‘quv markazi</span>
+        <h2>Ziyo Lab</h2>
+        <p class="note" data-ru>Курсы с ценами, расписание групп, преподаватели, запись в Telegram.</p>
+        <p class="note" data-uz>Kurslar narxi bilan, guruhlar jadvali, o‘qituvchilar, Telegram orqali yozilish.</p>
+      </div>
+      <span class="open" data-ru>Открыть</span><span class="open" data-uz>Ochish</span>
+    </a>
+  </li>
+  <li>
+    <a href="beauty-time-zahra/">
+      <div>
+        <span class="kind" data-ru>Салон красоты</span><span class="kind" data-uz>Go‘zallik saloni</span>
+        <h2>The Beauty Time by Zahra</h2>
+        <p class="note" data-ru>Услуги, два филиала, запись по телефону и в WhatsApp.</p>
+        <p class="note" data-uz>Xizmatlar, ikki filial, telefon va WhatsApp orqali yozilish.</p>
+      </div>
+      <span class="open" data-ru>Открыть</span><span class="open" data-uz>Ochish</span>
+    </a>
+  </li>
+  <li>
+    <a href="shosh-art/">
+      <div>
+        <span class="kind" data-ru>Ресторан</span><span class="kind" data-uz>Restoran</span>
+        <h2>Shosh Art</h2>
+        <p class="note" data-ru>Узбекская кухня: меню, залы, бронь стола.</p>
+        <p class="note" data-uz>O‘zbek taomlari: menyu, zallar, stol band qilish.</p>
+      </div>
+      <span class="open" data-ru>Открыть</span><span class="open" data-uz>Ochish</span>
+    </a>
+  </li>
+  <li>
+    <a href="muhteshem-doner/">
+      <div>
+        <span class="kind" data-ru>Кафе</span><span class="kind" data-uz>Kafe</span>
+        <h2>Muhteshem Doner</h2>
+        <p class="note" data-ru>Турецкая кухня, поздние часы, доставка.</p>
+        <p class="note" data-uz>Turk taomlari, kech soatlar, yetkazib berish.</p>
+      </div>
+      <span class="open" data-ru>Открыть</span><span class="open" data-uz>Ochish</span>
+    </a>
+  </li>
+</ul>
+
+<section class="close">
+  <h2 data-ru>Хотите такой же — со своими курсами и ценами?</h2>
+  <h2 data-uz>Xuddi shunday — o‘z kurslaringiz va narxlaringiz bilan?</h2>
+  <p data-ru>Напишите в Telegram название и чем занимаетесь. Пришлём цену и срок в тот же день.</p>
+  <p data-uz>Telegramga nomingizni va nima bilan shug‘ullanishingizni yozing. Narx va muddatni o‘sha kuni yuboramiz.</p>
+  <a class="btn" href="https://t.me/" rel="noopener">Telegram</a>
+</section>
+
+<footer>
+  <span>Avazbek.</span>
+  <span data-ru>Ташкент, 2026</span>
+  <span data-uz>Toshkent, 2026</span>
+  <span data-ru>Демо-макеты, не действующие сайты компаний</span>
+  <span data-uz>Demo-maketlar, kompaniyalarning amaldagi saytlari emas</span>
+</footer>
+
+</div>
+<script>
+document.querySelectorAll('[data-setlang]').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.documentElement.setAttribute('data-lang',b.dataset.setlang);
+    document.documentElement.lang=b.dataset.setlang;
+    document.querySelectorAll('[data-setlang]').forEach(function(x){
+      x.setAttribute('aria-pressed',String(x===b));
+    });
+  });
+});
+</script>
+</body>
+</html>
